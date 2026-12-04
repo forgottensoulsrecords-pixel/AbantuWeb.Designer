@@ -1,7 +1,7 @@
-/* Luxury AbantuWeb.Designer art direction: obsidian, warm ivory and polished amber. */
+/* AbantuWeb.Designer: polished African-inspired studio identity in obsidian, ember and gold. */
 :root {
-  --red: #f29a19;
-  --red-dark: #bd650b;
+  --red: #ff9a16;
+  --red-dark: #bd4d08;
   --cream: #f5ead7;
   --peach: #e9aa52;
   --ink: #f7f1e8;
@@ -13,10 +13,10 @@
   color-scheme: dark;
 }
 
-html { scroll-behavior: smooth; background: #100e0b; }
+html { scroll-behavior: smooth; background: #0a0908; }
 body {
   color: #f7f1e8;
-  background: #100e0b;
+  background: #0c0b09;
   background-image: radial-gradient(ellipse at 50% 0, #392411 0, transparent 42%);
 }
 ::selection { color: #120e08; background: #f3a528; }
@@ -27,27 +27,22 @@ body {
   top: 0;
   height: 82px;
   padding-inline: max(5vw, 24px);
-  background: #100e0bf2;
-  border-bottom: 1px solid #bc741b55;
-  box-shadow: 0 8px 30px #0005;
+  background: #0a0908f2;
+  border-bottom: 1px solid #bc741b66;
+  box-shadow: 0 8px 30px #0007;
   backdrop-filter: blur(18px);
 }
 .main-logo { width: 286px; height: 72px; object-fit: contain; }
 .desktop-nav { gap: clamp(16px, 2.2vw, 34px); }
-.desktop-nav a {
-  color: #eee3d2;
-  font-size: 13px;
-  font-weight: 600;
-  transition: color .2s ease;
-}
-.desktop-nav a:hover { color: #f5a623; }
+.desktop-nav a { color: #eee3d2; font-size: 13px; font-weight: 600; transition: color .2s ease; }
+.desktop-nav a:hover { color: #ffad2e; }
 .desktop-nav .nav-wa {
   padding: 12px 19px;
   color: #17110a;
   border: 1px solid #ffbd52;
   border-radius: 3px;
   background: linear-gradient(135deg, #ffd178, #d77b0d);
-  box-shadow: 0 5px 22px #ee941b35;
+  box-shadow: 0 5px 22px #ee941b45;
 }
 
 .hero {
@@ -57,17 +52,22 @@ body {
   overflow: hidden;
   color: #f8f2e9;
   background:
-    radial-gradient(ellipse at 78% 45%, #75430e66 0, transparent 33%),
-    radial-gradient(ellipse at 4% 5%, #57341666 0, transparent 34%),
-    linear-gradient(115deg, #15120f 0%, #21180f 48%, #100e0c 100%);
+    radial-gradient(ellipse at 75% 48%, #9a4a0b40 0, transparent 35%),
+    radial-gradient(ellipse at 4% 5%, #57341670 0, transparent 34%),
+    linear-gradient(115deg, #11100f 0%, #21180f 48%, #090807 100%);
 }
 .hero:before {
   z-index: -1;
-  opacity: .76;
-  background:
-    radial-gradient(ellipse at 80% 47%, #f8a51c1c, transparent 34%),
-    repeating-linear-gradient(90deg, transparent 0 87px, #e98f1410 88px 90px, transparent 91px 178px),
-    linear-gradient(135deg, transparent 49.8%, #e8952428 50%, transparent 50.3%);
+  opacity: .94;
+  background-image:
+    radial-gradient(ellipse at 79% 49%, #ffa51228 0, transparent 30%),
+    repeating-linear-gradient(90deg, transparent 0 87px, #e98f1414 88px 90px, transparent 91px 178px),
+    repeating-conic-gradient(from 45deg at 50% 50%, #f7a31b0c 0deg 2deg, transparent 2deg 45deg),
+    url("Spearhead%20A%20Emblem.png");
+  background-repeat: no-repeat, repeat, repeat, no-repeat;
+  background-size: auto, auto, 150px 150px, min(34vw, 430px) auto;
+  background-position: center, center, 0 0, 76% 48%;
+  mask-image: linear-gradient(90deg, #000 0%, #000b 45%, #0008 100%);
 }
 .hero:after {
   position: absolute;
@@ -75,20 +75,21 @@ body {
   right: 0;
   bottom: 0;
   left: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, #e99b2b, transparent);
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #ffae25, #ffda7c, #e8750d, transparent);
+  box-shadow: 0 0 20px #f28c1d;
   content: '';
 }
 .hero-copy { max-width: 590px; }
 .eyebrow { color: #d3b88f; letter-spacing: .18em; }
 .eyebrow span { background: #f3a623; box-shadow: 0 0 14px #f3a623; }
-.hero h1 { color: #fff9f0; letter-spacing: -.055em; }
-.hero h1 strong { color: #f0a12a; text-shadow: 0 4px 35px #e9902540; }
-.hero-subtitle { max-width: 420px; color: #c9bba8; }
+.hero h1 { color: #fff9f0; letter-spacing: -.055em; text-shadow: 0 4px 26px #0008; }
+.hero h1 strong { color: #f0a12a; text-shadow: 0 4px 35px #e9902566; }
+.hero-subtitle { max-width: 420px; color: #d2c2ad; }
 .brush-offer {
-  border: 1px solid #e8a43a66;
+  border: 1px solid #e8a43a88;
   background: linear-gradient(100deg, #5c3715, #281b10);
-  box-shadow: inset 0 1px #ffffff12, 0 9px 30px #0003;
+  box-shadow: inset 0 1px #ffffff18, 0 9px 30px #0005;
 }
 .brush-offer b { color: #ffd273; }
 .hero-button {
@@ -96,26 +97,28 @@ body {
   border: 1px solid #ffc458;
   border-radius: 3px;
   background: linear-gradient(135deg, #ffd178, #d98010);
-  box-shadow: 0 8px 28px #e98f2838;
+  box-shadow: 0 8px 28px #e98f2845;
   transition: transform .2s ease, box-shadow .2s ease;
 }
-.hero-button:hover { transform: translateY(-2px); box-shadow: 0 12px 36px #e98f2855; }
-.device-showcase { filter: drop-shadow(0 26px 35px #0008); }
-.device-sun { background: radial-gradient(circle, #f8a52a44, transparent 68%); }
-.laptop-screen { border-color: #9b652b; box-shadow: 0 0 0 1px #f2b34b44, 0 0 44px #e88b2026; }
+.hero-button:hover { transform: translateY(-2px); box-shadow: 0 12px 36px #e98f2870; }
+.device-showcase { filter: drop-shadow(0 26px 35px #0009); }
+.device-sun { background: radial-gradient(circle, #f8a52a55, transparent 68%); }
+.laptop-screen { border-color: #9b652b; box-shadow: 0 0 0 1px #f2b34b55, 0 0 44px #e88b2033; }
 .browser-bar { background: #211b15; }
 .preview-nav { background: #fffaf3; }
 .preview-hero { background: linear-gradient(120deg, #f2e2c9, #fff8eb); }
 .preview-copy b { background: #bd650b; }
 .preview-products { background: #fffaf3; }
 .phone { border-color: #ad7a3a; box-shadow: 0 15px 40px #0009; }
-.device-label { color: #f4e9d8; border: 1px solid #d3923e44; background: #17120ddf; box-shadow: 0 12px 30px #0006; }
+.device-label { color: #f4e9d8; border: 1px solid #d3923e66; background: #17120ded; box-shadow: 0 12px 30px #0007; }
 .device-label small { color: #c6b59e; }
 
 .pricing {
   position: relative;
   color: #f5eee4;
-  background: linear-gradient(180deg, #15120f, #100e0c 72%);
+  background:
+    radial-gradient(ellipse at 50% 0, #3a2615 0, transparent 44%),
+    linear-gradient(180deg, #15120f, #0d0b09 72%);
 }
 .pricing:before {
   position: absolute;
@@ -123,27 +126,28 @@ body {
   right: 10%;
   left: 10%;
   height: 1px;
-  background: linear-gradient(90deg, transparent, #d58b2a88, transparent);
+  background: linear-gradient(90deg, transparent, #d58b2a, #ffe2a0, #d58b2a, transparent);
+  box-shadow: 0 0 15px #eaa13b;
   content: '';
 }
-.pricing-title { color: #fff7eb; }
+.pricing-title { color: #fff7eb; text-shadow: 0 0 28px #f0a12a24; }
 .plan {
   color: #ede3d5;
   border: 1px solid #55402a;
   border-radius: 8px;
-  background: linear-gradient(155deg, #211c16, #171411 65%);
-  box-shadow: 0 18px 44px #0005, inset 0 1px #ffffff08;
+  background: linear-gradient(155deg, #211c16, #14110e 65%);
+  box-shadow: 0 18px 44px #0007, inset 0 1px #ffffff0c;
   transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
 }
-.plan:hover { transform: translateY(-5px); border-color: #a76b24; box-shadow: 0 24px 48px #0007, 0 0 24px #df8d2112; }
+.plan:hover { transform: translateY(-5px); border-color: #c17a22; box-shadow: 0 24px 48px #0008, 0 0 24px #df8d2120; }
 .plan.popular-plan {
   border-color: #d78a22;
   background: linear-gradient(155deg, #342315, #1d1711 68%);
-  box-shadow: 0 18px 50px #0006, 0 0 35px #d4871b18;
+  box-shadow: 0 18px 50px #0007, 0 0 35px #d4871b24;
 }
 .plan h3 { color: #fff4e3; }
 .plan p, .plan li { color: #c7b9a5; }
-.plan-emblem { filter: drop-shadow(0 2px 9px #f0a12633); }
+.plan-emblem { filter: drop-shadow(0 2px 12px #f0a12655); }
 .plan-icon { color: #f0a12a; background: #382817; }
 .popular-plan .plan-icon { color: #1b1309; background: #e99a28; }
 .plan-price b { color: #fff4e3; }
@@ -161,13 +165,12 @@ body {
   transition: color .2s ease, background .2s ease, transform .2s ease;
 }
 .plan-button:hover { color: #17110a; background: #eda02c; transform: translateY(-1px); }
-
 .addon-strip {
   color: #f2e7d7;
   border: 1px solid #54402b;
   border-radius: 7px;
   background: linear-gradient(120deg, #211a13, #181411);
-  box-shadow: 0 14px 36px #0003;
+  box-shadow: 0 14px 36px #0005;
 }
 .addon-heading small, .addon-option small, .selected-total small { color: #bba78d; }
 .addon-option { color: #eee2d0; }
@@ -179,12 +182,12 @@ body {
 .brush-payment {
   border: 1px solid #9a6523;
   background: radial-gradient(ellipse at 50% 0, #704513, transparent 68%), linear-gradient(120deg, #241a10, #15110d);
-  box-shadow: 0 16px 40px #0005, inset 0 1px #ffffff10;
+  box-shadow: 0 16px 40px #0006, inset 0 1px #ffffff12;
 }
 .brush-payment a { color: #ffd073; }
 .trust-row { color: #c8b9a4; }
 .trust-row i { background: #72552f; }
-footer { color: #bfb09a; border-top: 1px solid #49351f; background: #0c0b09; }
+footer { color: #bfb09a; border-top: 1px solid #49351f; background: #090807; }
 
 .invoice-dialog {
   color: #f3e8d8;
@@ -193,7 +196,7 @@ footer { color: #bfb09a; border-top: 1px solid #49351f; background: #0c0b09; }
   background: linear-gradient(145deg, #241b12, #12100d);
   box-shadow: 0 30px 100px #000b;
 }
-.invoice-dialog::backdrop { background: #080705c9; backdrop-filter: blur(5px); }
+.invoice-dialog::backdrop { background: #080705d9; backdrop-filter: blur(5px); }
 .invoice-dialog h2 { color: #fff4e5; }
 .dialog-intro, .invoice-dialog label { color: #cbbba4; }
 .invoice-box { border-color: #55402a; background: #17130f; }
@@ -209,18 +212,23 @@ footer { color: #bfb09a; border-top: 1px solid #49351f; background: #0c0b09; }
 @media (max-width: 900px) {
   .topbar { padding-inline: 28px; }
   .main-logo { width: 250px; height: 64px; }
+  .hero:before { background-size: auto, auto, 130px 130px, min(40vw, 360px) auto; background-position: center, center, 0 0, 78% 48%; }
 }
 @media (max-width: 620px) {
   .topbar { height: 72px; padding: 0 15px; }
   .main-logo { width: 200px; height: 56px; }
-  .hero { background: radial-gradient(ellipse at 50% 70%, #57341166, transparent 52%), linear-gradient(150deg, #1b1510, #100e0c 74%); }
-  .hero:before { opacity: .4; }
+  .hero { background: radial-gradient(ellipse at 50% 70%, #57341170, transparent 52%), linear-gradient(150deg, #1b1510, #100e0c 74%); }
+  .hero:before {
+    opacity: .62;
+    background-size: auto, auto, 100px 100px, min(74vw, 330px) auto;
+    background-position: center, center, 0 0, 50% 77%;
+    mask-image: linear-gradient(180deg, #000 0%, #0008 62%, #0004 100%);
+  }
+  .hero-copy { text-shadow: 0 2px 18px #000; }
   .plan { border-radius: 6px; }
   .addon-strip { border-radius: 6px; }
 }
-@media (max-width: 370px) {
-  .main-logo { width: 170px; height: 50px; }
-}
+@media (max-width: 370px) { .main-logo { width: 170px; height: 50px; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
