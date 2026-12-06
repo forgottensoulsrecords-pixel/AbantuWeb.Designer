@@ -1,48 +1,9 @@
-/* Hotfix: keep the supplied brand mark compact, visible and out of the hero copy. */
-.brand-lockup { display:flex; flex:0 0 auto; align-items:center; gap:10px; text-decoration:none; }
-.brand-mark { display:block; flex:0 0 42px; width:42px; height:42px; object-fit:contain; filter:drop-shadow(0 0 8px #f49b2750); }
-.brand-name { display:flex; flex-direction:column; color:#f8f3ec; font-family:var(--display,'Manrope',sans-serif); font-size:clamp(15px,1.55vw,20px); font-weight:800; letter-spacing:-.045em; line-height:1; white-space:nowrap; }
-.brand-name strong { color:#f5a21e; }
-.brand-name small { margin-top:5px; color:#d5c6b0; font-family:var(--font,'DM Sans',sans-serif); font-size:7px; font-weight:700; letter-spacing:.18em; }
-.footer-brand .brand-mark { width:38px; height:38px; flex-basis:38px; }
-.footer-brand .brand-name { font-size:17px; }
-
-/* Remove the oversized spearhead watermark that was competing with the page. */
-.hero.heritage-hero:before {
-  z-index:0;
-  opacity:.64;
-  pointer-events:none;
-  background-image:
-    radial-gradient(ellipse at 75% 42%, #f5a12520, transparent 34%),
-    repeating-linear-gradient(135deg, transparent 0 72px, #df921516 73px 75px, transparent 76px 145px),
-    repeating-linear-gradient(45deg, transparent 0 112px, #f8c46b0b 113px 115px, transparent 116px 225px);
-  background-repeat:no-repeat,repeat,repeat;
-  background-size:auto,auto,auto;
-  background-position:center;
-  mask-image:linear-gradient(90deg,#000 0%,#000b 58%,#0006 100%);
-}
-.hero.heritage-hero .hero-copy,
-.hero.heritage-hero .device-showcase,
-.hero.heritage-hero .scroll-cue { position:relative; z-index:1; }
-.hero.heritage-hero { isolation:isolate; }
-
-/* Consistent sizing and spacing across the brand pages. */
-.topbar { gap:20px; }
-.desktop-nav { flex-wrap:nowrap; }
-.footer-main .brand-lockup { margin-right:auto; }
-@media (max-width:1000px) {
-  .brand-mark { flex-basis:38px; width:38px; height:38px; }
-  .brand-name { font-size:16px; }
-  .brand-name small { font-size:6px; }
-}
-@media (max-width:700px) {
-  .brand-lockup { gap:7px; }
-  .brand-mark { flex-basis:34px; width:34px; height:34px; }
-  .brand-name { font-size:15px; }
-  .brand-name small { font-size:5px; letter-spacing:.15em; }
-}
-@media (max-width:370px) {
-  .brand-mark { flex-basis:30px; width:30px; height:30px; }
-  .brand-name { font-size:13px; }
-  .desktop-nav .nav-wa { padding-inline:9px; }
-}
+/* AbantuWeb campaign overrides — flyer-matched navy and molten gold */
+:root{--gold:#ffad24;--gold-bright:#ffc44b}
+.brand-lockup{display:flex;align-items:center;gap:10px;text-decoration:none}.brand-name{color:#fff}.brand-name strong{color:var(--gold)}
+.hero.heritage-hero{background-color:#080b25}.hero.heritage-hero:before{opacity:.9}.hero.heritage-hero .hero-copy,.hero.heritage-hero .device-showcase,.hero.heritage-hero .scroll-cue{position:relative;z-index:5}
+.hero-kicker{color:#ffac24;text-shadow:0 4px 18px #050617}.hero h1 strong{color:var(--gold)}
+.services-section{background:linear-gradient(135deg,#fffaf1,#fff6df)}.section-heading h2 strong{color:#d98a20}
+.plan.popular-plan{border-color:#f2a126}.popular-ribbon,.popular-plan .plan-button{background:linear-gradient(135deg,#ffb22a,#dd7417)}
+.topbar{box-shadow:0 8px 30px #02030a66}
+@media(max-width:620px){.brand-name{letter-spacing:-.04em}.brand-name small{letter-spacing:.14em}.hero.heritage-hero:before{opacity:.75}}
