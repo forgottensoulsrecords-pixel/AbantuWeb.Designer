@@ -1,14 +1,2 @@
 /* Final campaign overrides */
-:root { --gold:#ffab24; --gold-bright:#ffc84b; }
-.topbar { box-shadow: 0 8px 30px rgba(2,3,10,.66); }
-.brand-name strong { color: var(--gold); }
-.hero.heritage-hero { background-color:#080a20; }
-.hero.heritage-hero:before { opacity:.9; }
-.services-section { border-top:4px solid var(--gold); }
-.pricing { border-top:4px solid #b86210; }
-@media(max-width:620px) {
-  .topbar { position:sticky; }
-  body { min-width:320px; }
-  .hero h1 { text-wrap:balance; }
-  .hero-subtitle { max-width:36ch; }
-}
+:root{--gold:#ffab24;--gold-bright:#ffc84b}.topbar{box-shadow:0 8px 30px #02030a66}.brand-name strong{color:var(--gold)}.hero.heritage-hero{background-color:#080a20}.hero.heritage-hero:before{opacity:.94}.hero.heritage-hero .hero-copy,.hero.heritage-hero .device-showcase,.hero.heritage-hero .scroll-cue{position:relative;z-index:5}.hero-kicker{color:#ffac24;text-shadow:0 4px 18px #050617}.hero h1 strong{color:var(--gold)}.services-section{background:linear-gradient(135deg,#fffaf1,#fff6df)}.section-heading h2 strong{color:#d98a20}.plan.popular-plan{border-color:#f2a126}.popular-ribbon,.popular-plan .plan-button{background:linear-gradient(135deg,#ffb22a,#dd7417)}
