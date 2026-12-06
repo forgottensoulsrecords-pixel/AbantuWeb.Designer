@@ -1,9 +1,2 @@
-/* AbantuWeb campaign overrides — flyer-matched navy and molten gold */
-:root{--gold:#ffad24;--gold-bright:#ffc44b}
-.brand-lockup{display:flex;align-items:center;gap:10px;text-decoration:none}.brand-name{color:#fff}.brand-name strong{color:var(--gold)}
-.hero.heritage-hero{background-color:#080b25}.hero.heritage-hero:before{opacity:.9}.hero.heritage-hero .hero-copy,.hero.heritage-hero .device-showcase,.hero.heritage-hero .scroll-cue{position:relative;z-index:5}
-.hero-kicker{color:#ffac24;text-shadow:0 4px 18px #050617}.hero h1 strong{color:var(--gold)}
-.services-section{background:linear-gradient(135deg,#fffaf1,#fff6df)}.section-heading h2 strong{color:#d98a20}
-.plan.popular-plan{border-color:#f2a126}.popular-ribbon,.popular-plan .plan-button{background:linear-gradient(135deg,#ffb22a,#dd7417)}
-.topbar{box-shadow:0 8px 30px #02030a66}
-@media(max-width:620px){.brand-name{letter-spacing:-.04em}.brand-name small{letter-spacing:.14em}.hero.heritage-hero:before{opacity:.75}}
+/* Final campaign overrides */
+:root{--gold:#ffab24;--gold-bright:#ffc84b}.topbar{box-shadow:0 8px 30px #02030a66}.brand-name strong{color:var(--gold)}.hero.heritage-hero{background-color:#080a20}.hero.heritage-hero:before{opacity:.94}.hero.heritage-hero .hero-copy,.hero.heritage-hero .device-showcase,.hero.heritage-hero .scroll-cue{position:relative;z-index:5}.hero-kicker{color:#ffac24;text-shadow:0 4px 18px #050617}.hero h1 strong{color:var(--gold)}.services-section{background:linear-gradient(135deg,#fffaf1,#fff6df)}.section-heading h2 strong{color:#d98a20}.plan.popular-plan{border-color:#f2a126}.popular-ribbon,.popular-plan .plan-button{background:linear-gradient(135deg,#ffb22a,#dd7417)}
