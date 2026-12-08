@@ -1,2 +1,195 @@
-/* Final campaign overrides */
-:root{--gold:#ffab24;--gold-bright:#ffc84b}.topbar{box-shadow:0 8px 30px #02030a66}.brand-name strong{color:var(--gold)}.hero.heritage-hero{background-color:#080a20}.hero.heritage-hero:before{opacity:.94}.hero.heritage-hero .hero-copy,.hero.heritage-hero .device-showcase,.hero.heritage-hero .scroll-cue{position:relative;z-index:5}.hero-kicker{color:#ffac24;text-shadow:0 4px 18px #050617}.hero h1 strong{color:var(--gold)}.services-section{background:linear-gradient(135deg,#fffaf1,#fff6df)}.section-heading h2 strong{color:#d98a20}.plan.popular-plan{border-color:#f2a126}.popular-ribbon,.popular-plan .plan-button{background:linear-gradient(135deg,#ffb22a,#dd7417)}
+/* AbantuWeb.Designer — polished, people-first South African identity */
+:root {
+  --gold: #d7a64a;
+  --gold-bright: #f0c66d;
+  --navy: #101714;
+  --navy-2: #18231d;
+  --cream: #f6f1e7;
+  --ink: #1b211d;
+  --display: 'Manrope', sans-serif;
+  --font: 'DM Sans', sans-serif;
+  --aw-cursor: url("Spearhead%20A%20Emblem.png") 8 8;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  color: var(--cream);
+  background: #101714;
+  font-family: var(--font), sans-serif;
+  cursor: var(--aw-cursor), auto;
+}
+a, button, input, label, summary, select { cursor: var(--aw-cursor), pointer; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--gold-bright);
+  outline-offset: 4px;
+}
+
+/* Use the supplied A emblem consistently, without letting it overwhelm the content. */
+img[src*="Molten%20Gold%20Spearhead%20Emblem"],
+img[src*="Molten Gold Spearhead Emblem"] {
+  content: url("Spearhead%20A%20Emblem.png");
+}
+.brand-lockup { gap: 9px; }
+.brand-mark, .footer-brand .brand-mark,
+.legal-page + .site-footer .footer-main .brand-mark {
+  width: 34px;
+  height: 34px;
+  filter: drop-shadow(0 2px 8px #d7a64a44);
+}
+.brand-name { letter-spacing: -.045em; }
+.brand-name strong { color: var(--gold-bright); }
+.brand-name small { color: #b7c1b6; letter-spacing: .16em; }
+
+.topbar {
+  position: sticky;
+  top: 0;
+  height: 72px;
+  padding-inline: max(calc((100vw - 1200px) / 2), 5vw);
+  background: rgb(16 23 20 / 94%);
+  border-bottom: 1px solid rgb(240 198 109 / 15%);
+  box-shadow: 0 8px 28px rgb(0 0 0 / 18%);
+  backdrop-filter: blur(16px);
+}
+.desktop-nav { gap: clamp(14px, 2vw, 27px); }
+.desktop-nav a {
+  color: #dbe0d8;
+  font-size: 13px;
+  font-weight: 600;
+  transition: color .2s ease, background .2s ease, transform .2s ease;
+}
+.desktop-nav a:hover { color: var(--gold-bright); }
+.desktop-nav .nav-wa {
+  padding: 11px 17px;
+  border: 1px solid rgb(240 198 109 / 50%);
+  border-radius: 999px;
+  background: #d7a64a;
+  color: #171b16;
+}
+.desktop-nav .nav-wa:hover { background: #f0c66d; color: #171b16; transform: translateY(-1px); }
+
+.hero.heritage-hero {
+  min-height: min(720px, calc(100svh - 72px));
+  background: radial-gradient(ellipse at 79% 44%, #5365443b, transparent 39%), #101714;
+}
+.hero.heritage-hero:before {
+  opacity: .42;
+  background-image: radial-gradient(ellipse at 78% 45%, #d7a64a19, transparent 36%),
+    linear-gradient(90deg, transparent 49.8%, #d7a64a0b 50%, transparent 50.2%);
+}
+.hero:after { border-color: rgb(215 166 74 / 8%); }
+.hero-copy { max-width: 610px; }
+.hero-kicker { color: var(--gold-bright); font-size: clamp(20px, 2.2vw, 29px); letter-spacing: .17em; }
+.hero h1 { max-width: 700px; font-size: clamp(44px, 5.3vw, 72px); line-height: 1.04; letter-spacing: -.055em; }
+.hero h1 strong { color: var(--gold-bright); }
+.hero-subtitle { max-width: 510px; color: #c1c9bf; font-size: 16px; line-height: 1.8; }
+.hero-emblem {
+  width: clamp(145px, 19vw, 260px);
+  height: clamp(145px, 19vw, 260px);
+  top: 2px;
+  right: 7%;
+  opacity: .82;
+  filter: drop-shadow(0 12px 25px #0008) drop-shadow(0 0 18px #d7a64a30);
+}
+.device-sun { opacity: .5; }
+.device-label { border: 1px solid rgb(240 198 109 / 20%); border-radius: 14px; background: rgb(16 23 20 / 88%); }
+.brush-offer { color: #f0c66d; }
+.hero-button {
+  min-height: 48px;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: #d7a64a;
+  color: #171b16;
+  font-weight: 800;
+  box-shadow: 0 8px 24px #d7a64a24;
+  transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+}
+.hero-button:hover { transform: translateY(-2px); background: #f0c66d; box-shadow: 0 12px 30px #d7a64a35; }
+
+.services-section {
+  padding-block: clamp(64px, 8vw, 104px);
+  background: #f6f1e7;
+  color: #1b211d;
+}
+.section-heading h2, .section-heading .pricing-title { letter-spacing: -.045em; }
+.section-heading h2 strong, .pricing-title strong { color: #9c7131; }
+.section-heading > p:not(.eyebrow) { color: #667067; line-height: 1.75; }
+.service-grid { gap: 16px; }
+.service-card {
+  border: 1px solid #e6dfd1;
+  border-radius: 16px;
+  background: #fffdf8;
+  box-shadow: 0 8px 28px rgb(36 41 33 / 5%);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.service-card:hover { transform: translateY(-5px); border-color: #d7a64a88; box-shadow: 0 18px 40px rgb(36 41 33 / 10%); }
+.service-symbol { color: #9c7131; }
+.service-card h3 { letter-spacing: -.025em; }
+
+.pricing {
+  padding-block: clamp(60px, 7vw, 92px);
+  background: #eee8dc;
+  color: #1b211d;
+}
+.plan-grid { gap: 18px; }
+.plan {
+  overflow: hidden;
+  border: 1px solid #e1d8c8;
+  border-radius: 18px;
+  background: #fffdf8;
+  box-shadow: 0 12px 34px rgb(36 41 33 / 6%);
+  transition: transform .24s ease, box-shadow .24s ease;
+}
+.plan:hover { transform: translateY(-5px); box-shadow: 0 20px 46px rgb(36 41 33 / 12%); }
+.popular-plan { border: 2px solid #c39542; }
+.popular-ribbon { background: #c39542; color: #171b16; }
+.plan-emblem { width: 30px; height: 30px; object-fit: contain; }
+.plan-button, .addon-option input { accent-color: #9c7131; }
+.plan-button {
+  border: 0;
+  border-radius: 999px;
+  background: #18231d;
+  color: #f6f1e7;
+  font-weight: 700;
+  transition: background .2s ease, transform .2s ease;
+}
+.plan-button:hover { background: #334536; transform: translateY(-1px); }
+.trust-badge { border-color: #dfd1b3; border-radius: 14px; background: #fffaf0; }
+.trust-seal { color: #9c7131; }
+.addon-strip { border-radius: 14px; }
+.brush-payment { border-radius: 16px; }
+
+.about-teaser {
+  padding-block: clamp(56px, 7vw, 88px);
+  background: #18231d;
+}
+.about-teaser h2 { letter-spacing: -.04em; }
+.about-teaser h2 strong { color: var(--gold-bright); }
+.site-footer { background: #0c120f; border-top: 1px solid rgb(240 198 109 / 14%); }
+.footer-links a:hover { color: var(--gold-bright); }
+.footer-legal, .footer-copyright { color: #a8b1a7; }
+
+/* Keep decorative pointer trails and motion subtle; respect accessibility settings. */
+.heritage-canvas { opacity: .28; }
+.reveal { transition: opacity .55s ease, transform .55s ease; }
+.legal-hero { background: radial-gradient(ellipse at 75% 35%, #53654438, transparent 40%), #101714; }
+.legal-emblem { width: 46px; height: 46px; object-fit: contain; }
+
+@media (max-width: 900px) {
+  .topbar { padding-inline: 24px; }
+  .hero-emblem { right: 0; width: 190px; height: 190px; }
+}
+@media (max-width: 620px) {
+  .topbar { height: 66px; padding-inline: 15px; }
+  .brand-mark, .footer-brand .brand-mark { width: 30px; height: 30px; }
+  .brand-name { font-size: 15px; }
+  .hero.heritage-hero { min-height: 0; }
+  .hero h1 { font-size: clamp(40px, 11vw, 54px); }
+  .hero-subtitle { font-size: 15px; }
+  .hero-emblem { width: 120px; height: 120px; top: 0; right: 0; opacity: .55; }
+  .service-grid, .plan-grid { gap: 13px; }
+  .service-card, .plan { border-radius: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
