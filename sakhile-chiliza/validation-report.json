@@ -1,0 +1,79 @@
+{
+  "validation": "passed for supplied master-derived assets; animations not supplied",
+  "assets": [
+    {
+      "file": "README.md",
+      "bytes": 1579
+    },
+    {
+      "file": "avatar-800.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "transparent_pixels": 416512,
+      "opaque_pixels": 217332,
+      "has_transparency": true,
+      "sha256": "21e1b43d7d4cc8d9b5809692d631bbfcd7bd0f7c30c4135520e5ee4985cf9c75"
+    },
+    {
+      "file": "character.json",
+      "bytes": 1060
+    },
+    {
+      "file": "master-1024.png",
+      "dimensions": [
+        1024,
+        2394
+      ],
+      "transparent_pixels": 1106753,
+      "opaque_pixels": 1311447,
+      "has_transparency": true,
+      "sha256": "7d4f5c9c2e2a84b5e12ad9e4a903c8896ddd5aa214580e5bd1f1cbcfecfcbeb2"
+    },
+    {
+      "file": "master-1536.png",
+      "dimensions": [
+        1536,
+        3591
+      ],
+      "transparent_pixels": 2490338,
+      "opaque_pixels": 2950800,
+      "has_transparency": true,
+      "sha256": "62d93d4a551af0c81d8d7a4b6db92b4914a66ba68789b6d4707dae8e4bb43515"
+    },
+    {
+      "file": "master-512.png",
+      "dimensions": [
+        512,
+        1197
+      ],
+      "transparent_pixels": 275084,
+      "opaque_pixels": 326353,
+      "has_transparency": true,
+      "sha256": "2d28a39713cffe69d6b9b5c6a10e44b1c3ef691b87c9d2d5c2d145706450d573"
+    },
+    {
+      "file": "master.png",
+      "dimensions": [
+        657,
+        1536
+      ],
+      "transparent_pixels": 462436,
+      "opaque_pixels": 542441,
+      "has_transparency": true,
+      "sha256": "3b522609bbed47a26ee0e8f66b2e09e00f62c0f18f88103a76619bd6e27cc7c7"
+    },
+    {
+      "file": "portrait.png",
+      "dimensions": [
+        489,
+        809
+      ],
+      "transparent_pixels": 145643,
+      "opaque_pixels": 247956,
+      "has_transparency": true,
+      "sha256": "445f805b46962afeb3aacab58c930073fcf45cbfec208cbe04c158f19f46a6ff"
+    }
+  ]
+}

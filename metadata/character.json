@@ -1,0 +1,26 @@
+{
+  "character_id": "maweb",
+  "display_name": "MaWeb",
+  "real_person_reference": "Nontombi Thabile Blose",
+  "universe": "AbantuWeb.Designer \u2014 The Kasi Digital Universe",
+  "role": "Female developer",
+  "art_direction": "Stylized comic/vector character based on the supplied reference photograph.",
+  "identity_preservation_notes": [
+    "Preserve the distinctive oversized double-loop braided hairstyle.",
+    "Preserve the reference subject's facial identity and skin tone in future artwork.",
+    "Do not substitute another person or invent a different character."
+  ],
+  "current_assets": {
+    "master_png": "png/maweb-master-transparent.png",
+    "master_webp": "webp/maweb-master-transparent.webp",
+    "white_background_original": "preview/maweb-master-white-background.png",
+    "preview": "preview/maweb-master-preview.jpg"
+  },
+  "animation_status": {
+    "walking": "not_created",
+    "coding": "not_created",
+    "talking": "not_created",
+    "waving": "not_created"
+  },
+  "notes": "This pack contains validated static master artwork only. Animation files and sprite sheets are not included yet."
+}

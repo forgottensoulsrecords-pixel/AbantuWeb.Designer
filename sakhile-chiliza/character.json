@@ -1,0 +1,47 @@
+{
+  "character_id": "sakhile-chiliza",
+  "name": "Sakhile Chiliza",
+  "role": "Lead Developer",
+  "brand": "AbantuWeb",
+  "identity_source": "approved individual master artwork",
+  "style": "Abantu Street Toon",
+  "status": "master-artwork-ready; movement-poses-pending",
+  "visual_identity_notes": [
+    "short close-cropped haircut",
+    "neat moustache and goatee",
+    "black oversized AbantuWeb T-shirt",
+    "black cargo trousers",
+    "black-and-white high-top sneakers",
+    "silver chain",
+    "black wristwatch",
+    "forearm tattoos"
+  ],
+  "assets": {
+    "master": "master.png",
+    "portrait": "portrait.png",
+    "avatar": "avatar-800.png",
+    "responsive": [
+      "master-512.png",
+      "master-1024.png",
+      "master-1536.png"
+    ]
+  },
+  "animations": {
+    "walking": {
+      "status": "pending",
+      "frames": []
+    },
+    "coding": {
+      "status": "pending",
+      "frames": []
+    },
+    "talking": {
+      "status": "pending",
+      "frames": []
+    },
+    "waving": {
+      "status": "pending",
+      "frames": []
+    }
+  }
+}
