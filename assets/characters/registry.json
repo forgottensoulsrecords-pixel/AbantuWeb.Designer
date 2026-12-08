@@ -1,0 +1,59 @@
+{
+  "collection": "Abantu Street Toon",
+  "version": 1,
+  "description": "Character identity and production registry for the AbantuWeb street-world cast. Keep each character's approved likeness consistent across every asset.",
+  "asset_policy": {
+    "use_only_owner_supplied_or_approved_art": true,
+    "do_not_invent_photorealistic_likeness": true,
+    "do_not_claim_motion_without_real_frames": true,
+    "record_license_and_source_before_publishing": true,
+    "recommended_character_folder": "assets/characters/{character-id}/",
+    "file_convention": ["portrait.png", "full-body.png", "avatar.webp", "expressions/{expression}.png", "poses/{pose}.png", "outfits/{outfit}.png", "animation/{action}/frame-001.png", "character.json"]
+  },
+  "characters": [
+    {
+      "id": "sakhile-chiliza",
+      "name": "Sakhile Chiliza",
+      "role": "Lead Developer",
+      "personality": ["smart", "creative", "confident"],
+      "style": "Abantu Street Toon",
+      "signature_look": ["all-black streetwear", "black oversized AbantuWeb T-shirt", "black cargo trousers", "black-and-white high-top sneakers", "silver chain", "black wristwatch"],
+      "asset_status": "approved-master-available; requested poses and expression set pending",
+      "known_assets": [
+        "sakhile-chiliza/master.png",
+        "sakhile-chiliza/master-512.png",
+        "sakhile-chiliza/master-1024.png",
+        "sakhile-chiliza/master-1536.png",
+        "sakhile-chiliza/portrait.png",
+        "sakhile-chiliza/avatar-800.png"
+      ],
+      "animation_status": {"typing": "pending", "talking": "pending", "walking": "pending", "waving": "pending"}
+    },
+    {
+      "id": "maweb",
+      "name": "MaWeb",
+      "role": "Female developer",
+      "personality": ["creative", "thoughtful", "confident"],
+      "style": "Abantu Street Toon",
+      "identity_notes": ["Preserve the distinctive oversized double-loop braided hairstyle and approved facial identity from the supplied source."],
+      "asset_status": "owner-reported-assets-uploaded; confirm current files and approved web export before production use",
+      "known_assets": ["MaWeb Animated Character Showcase.gif"],
+      "animation_status": {"typing": "not-verified", "talking": "not-verified", "walking": "not-verified", "waving": "not-verified"}
+    },
+    {"id":"gogo-digital","name":"Gogo Digital","person_name":"Gogo Ka Thingo","role":"Community guide","personality":["wise","warm","encouraging"],"style":"Abantu Street Toon","asset_status":"awaiting-owner-artwork","animation_status":{"talking":"not-created","walking":"not-created","waving":"not-created"}},
+    {"id":"bra-business","name":"Bra Business","person_name":"Dibanto Magubane","role":"Business consultant","personality":["practical","confident","supportive"],"style":"Abantu Street Toon","asset_status":"awaiting-owner-artwork","animation_status":{"talking":"not-created","walking":"not-created","advising":"not-created"}},
+    {"id":"taxi-boss","name":"Taxi Boss","person_name":"Spikili","role":"Transport specialist","personality":["energetic","street-smart","reliable"],"style":"Abantu Street Toon","asset_status":"awaiting-owner-artwork","animation_status":{"talking":"not-created","walking":"not-created","guiding":"not-created"}},
+    {"id":"dj-digital","name":"DJ Digital","person_name":"FORGOTTEN SOULs","role":"Entertainment specialist","personality":["expressive","rhythmic","bold"],"style":"Abantu Street Toon","asset_status":"awaiting-owner-artwork","animation_status":{"talking":"not-created","performing":"not-created","walking":"not-created"}},
+    {"id":"mama-kasi","name":"Mama Kasi","person_name":"Mam Khancela","role":"Family and community guide","personality":["caring","resourceful","welcoming"],"style":"Abantu Street Toon","asset_status":"awaiting-owner-artwork","animation_status":{"talking":"not-created","welcoming":"not-created","walking":"not-created"}},
+    {"id":"future-kid","name":"Future Kid","person_name":"Thingo Lwemvelo","role":"Technology and innovation guide","personality":["curious","inventive","optimistic"],"style":"Abantu Street Toon","asset_status":"awaiting-owner-artwork","animation_status":{"talking":"not-created","demonstrating":"not-created","walking":"not-created"}}
+  ],
+  "icon_categories": ["web-and-coding", "shopping-and-payments", "transport-and-taxis", "property-and-homes", "events-and-entertainment", "education-and-healthcare", "communication-and-support", "security-and-tracking"],
+  "asset_collections": [
+    {"id":"abantu-characters","purpose":"Approved main cast, identity references and character exports"},
+    {"id":"kasi-icons","purpose":"Original, consistent custom icons for site navigation and industry concepts"},
+    {"id":"street-environments","purpose":"Original township streets, buildings, taxi rank and neighborhood scenes"},
+    {"id":"business-characters","purpose":"Approved industry-specific characters and supporting cast"},
+    {"id":"family-characters","purpose":"Approved family and community representation"},
+    {"id":"animation-assets","purpose":"Real frame sequences, sprite sheets and interaction-ready poses"}
+  ]
+}
