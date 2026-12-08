@@ -1,0 +1,14 @@
+<!-- Original AbantuWeb Kasi-world illustration: community, creativity and Durban streets. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" fill="none">
+ <defs><linearGradient id="g" x1="100" y1="70" x2="670" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC247"/><stop offset="1" stop-color="#E48700"/></linearGradient></defs>
+ <circle cx="390" cy="310" r="250" fill="#F5A400" opacity=".08"/>
+ <path d="M50 536h656M83 534V288l122-92 124 92v246m-210-204h170m-170 58h170m-108 146V403h48v131m226 1V225h117v310m-117-247h117m-117 58h117m-77-58v-42h37v42m-37 99v-42h37v42m-193 188V360l72-53 72 53v174m-115-120h86m-86 48h86m-54 72v-74h25v74" stroke="url(#g)" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M60 288h298M418 225h117M303 360h144" stroke="#FFC247" stroke-width="5" stroke-linecap="round"/>
+ <g stroke="#FFF8EB" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="214" cy="312" r="25" fill="#8A4F32"/><path d="M183 360q31-31 62 0l11 82h-83l10-82Z" fill="#F5A400"/><path d="m191 385-30 30m73-30 28 27"/>
+  <circle cx="575" cy="385" r="23" fill="#5B392B"/><path d="M547 430q28-29 56 0l10 78h-75l9-78Z" fill="#FFF8EB"/><path d="m553 453-25 24m66-24 24 20"/>
+  <circle cx="633" cy="398" r="19" fill="#D99A70"/><path d="M610 438q23-24 46 0l8 69h-62l8-69Z" fill="#11100D"/>
+ </g>
+ <path d="M70 550h640" stroke="#F5A400" stroke-width="7" stroke-linecap="round"/><path d="m97 575 20-20 20 20-20 20-20-20Zm560 0 20-20 20 20-20 20-20-20Z" stroke="#FFC247" stroke-width="4"/>
+ <path d="M322 128h116m-58-58v116m-29-87 58 58m0-58-58 58" stroke="#F5A400" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+</svg>
