@@ -1,18 +1,18 @@
-/* AbantuWeb.Designer — polished Motherland-inspired brand system */
+/* AbantuWeb.Designer — Black & Gold Motherland campaign palette */
 :root {
-  --gold: #d7a64a;
-  --gold-bright: #f0c66d;
-  --navy: #101714;
-  --navy-2: #18231d;
-  --cream: #f6f1e7;
-  --ink: #1b211d;
+  --gold: #f5a400;
+  --gold-bright: #ffc247;
+  --navy: #050505;
+  --navy-2: #11100d;
+  --cream: #fff8eb;
+  --ink: #17130c;
   --aw-emblem: url("Spearhead%20A%20Emblem.png");
 }
 
 html { scroll-behavior: smooth; }
 body {
   color: var(--cream);
-  background: var(--navy);
+  background: #050505;
   cursor: url("Spearhead%20A%20Emblem.png") 8 8, auto;
 }
 a, button, input, label, summary, select {
@@ -23,7 +23,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   outline-offset: 4px;
 }
 
-/* Replace campaign artwork and decorative glyphs with the supplied brand emblem. */
+/* The supplied A emblem replaces the previous campaign mark everywhere. */
 img[src*="Molten%20Gold%20Spearhead%20Emblem"],
 img[src*="Molten Gold Spearhead Emblem"] { content: var(--aw-emblem); }
 .brand-lockup { gap: 9px; }
@@ -32,96 +32,87 @@ img[src*="Molten Gold Spearhead Emblem"] { content: var(--aw-emblem); }
   width: 34px;
   height: 34px;
   object-fit: contain;
-  filter: drop-shadow(0 2px 8px #d7a64a44);
+  filter: drop-shadow(0 2px 8px #f5a40066);
 }
 .brand-name { letter-spacing: -.045em; }
 .brand-name strong { color: var(--gold-bright); }
-.brand-name small { color: #b7c1b6; letter-spacing: .16em; }
+.brand-name small { color: #d7d0c4; letter-spacing: .16em; }
 
 .topbar {
   position: sticky;
   top: 0;
   height: 72px;
   padding-inline: max(calc((100vw - 1200px) / 2), 5vw);
-  background: rgb(16 23 20 / 94%);
-  border-bottom: 1px solid rgb(240 198 109 / 15%);
-  box-shadow: 0 8px 28px rgb(0 0 0 / 18%);
+  background: rgb(5 5 5 / 94%);
+  border-bottom: 1px solid rgb(245 164 0 / 28%);
+  box-shadow: 0 8px 30px rgb(0 0 0 / 48%);
   backdrop-filter: blur(16px);
 }
 .desktop-nav { gap: clamp(14px, 2vw, 27px); }
-.desktop-nav a {
-  color: #dbe0d8;
-  font-size: 13px;
-  font-weight: 600;
-  transition: color .2s ease, background .2s ease, transform .2s ease;
-}
+.desktop-nav a { color: #f0e9dc; font-size: 13px; font-weight: 600; transition: color .2s ease, transform .2s ease; }
 .desktop-nav a:hover { color: var(--gold-bright); }
 .desktop-nav .nav-wa {
   padding: 11px 17px;
-  border: 1px solid rgb(240 198 109 / 50%);
+  border: 1px solid #f5a400;
   border-radius: 999px;
-  background: var(--gold);
-  color: #171b16;
+  background: linear-gradient(135deg, #ffc247, #e48700);
+  color: #100d08;
 }
-.desktop-nav .nav-wa:hover { background: var(--gold-bright); color: #171b16; transform: translateY(-1px); }
+.desktop-nav .nav-wa:hover { background: var(--gold-bright); color: #100d08; transform: translateY(-1px); }
 
 .hero.heritage-hero {
   min-height: min(720px, calc(100svh - 72px));
-  background: radial-gradient(ellipse at 79% 44%, #5365443b, transparent 39%), var(--navy);
+  background: radial-gradient(ellipse at 79% 44%, #f5a4002e, transparent 34%), #050505;
 }
 .hero.heritage-hero:before {
-  opacity: .42;
-  background-image: radial-gradient(ellipse at 78% 45%, #d7a64a19, transparent 36%),
-    linear-gradient(90deg, transparent 49.8%, #d7a64a0b 50%, transparent 50.2%);
+  opacity: .58;
+  background-image: radial-gradient(ellipse at 78% 45%, #f5a40024, transparent 36%),
+    repeating-linear-gradient(135deg, transparent 0 90px, #f5a4000b 91px 93px, transparent 94px 180px);
 }
-.hero:after { border-color: rgb(215 166 74 / 8%); }
+.hero:after { border-color: #f5a4001c; }
 .hero-copy { max-width: 610px; }
 .hero-kicker { color: var(--gold-bright); font-size: clamp(20px, 2.2vw, 29px); letter-spacing: .17em; }
 .hero h1 { max-width: 700px; font-size: clamp(44px, 5.3vw, 72px); line-height: 1.04; letter-spacing: -.055em; }
 .hero h1 strong { color: var(--gold-bright); }
-.hero-subtitle { max-width: 510px; color: #c1c9bf; font-size: 16px; line-height: 1.8; }
+.hero-subtitle { max-width: 510px; color: #d1c9bc; font-size: 16px; line-height: 1.8; }
 .hero-emblem {
   width: clamp(145px, 19vw, 260px);
   height: clamp(145px, 19vw, 260px);
   top: 2px;
   right: 7%;
-  opacity: .82;
+  opacity: .86;
   object-fit: contain;
-  filter: drop-shadow(0 12px 25px #0008) drop-shadow(0 0 18px #d7a64a30);
+  filter: drop-shadow(0 12px 25px #000) drop-shadow(0 0 20px #f5a40055);
 }
-.device-sun { opacity: .5; }
-.device-label { border: 1px solid rgb(240 198 109 / 20%); border-radius: 14px; background: rgb(16 23 20 / 88%); }
+.device-sun { opacity: .62; background: #f5a400 !important; box-shadow: 0 0 90px #f5a40066; }
+.device-label { border: 1px solid #f5a40044; border-radius: 14px; background: #050505e6; }
 .brush-offer { color: var(--gold-bright); }
 .hero-button {
   min-height: 48px;
   padding: 13px 20px;
   border: 0;
   border-radius: 999px;
-  background: var(--gold);
-  color: #171b16;
+  background: linear-gradient(135deg, #ffc247, #e48700);
+  color: #100d08;
   font-weight: 800;
-  box-shadow: 0 8px 24px #d7a64a24;
+  box-shadow: 0 8px 24px #f5a40035;
   transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
 }
-.hero-button:hover { transform: translateY(-2px); background: var(--gold-bright); box-shadow: 0 12px 30px #d7a64a35; }
+.hero-button:hover { transform: translateY(-2px); background: #ffd06a; box-shadow: 0 12px 30px #f5a40055; }
 
-.services-section {
-  padding-block: clamp(64px, 8vw, 104px);
-  background: #f6f1e7;
-  color: var(--ink);
-}
+.services-section { padding-block: clamp(64px, 8vw, 104px); background: #fff8eb; color: var(--ink); }
 .section-heading h2, .section-heading .pricing-title { letter-spacing: -.045em; }
-.section-heading h2 strong, .pricing-title strong { color: #9c7131; }
-.section-heading > p:not(.eyebrow) { color: #667067; line-height: 1.75; }
+.section-heading h2 strong, .pricing-title strong { color: #b66d00; }
+.section-heading > p:not(.eyebrow) { color: #665d50; line-height: 1.75; }
 .service-grid { gap: 16px; }
 .service-card {
-  border: 1px solid #e6dfd1;
+  border: 1px solid #ead8b4;
   border-radius: 16px;
   background: #fffdf8;
-  box-shadow: 0 8px 28px rgb(36 41 33 / 5%);
+  box-shadow: 0 8px 28px rgb(40 25 5 / 8%);
   transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
 }
-.service-card:hover { transform: translateY(-5px); border-color: #d7a64a88; box-shadow: 0 18px 40px rgb(36 41 33 / 10%); }
+.service-card:hover { transform: translateY(-5px); border-color: #f5a400; box-shadow: 0 18px 40px rgb(40 25 5 / 15%); }
 .service-symbol {
   display: inline-flex;
   width: 34px;
@@ -135,61 +126,32 @@ img[src*="Molten Gold Spearhead Emblem"] { content: var(--aw-emblem); }
 }
 .service-card h3 { letter-spacing: -.025em; }
 
-.pricing {
-  padding-block: clamp(60px, 7vw, 92px);
-  background: #eee8dc;
-  color: var(--ink);
-}
+.pricing { padding-block: clamp(60px, 7vw, 92px); background: #f1e7d4; color: var(--ink); }
 .plan-grid { gap: 18px; }
-.plan {
-  overflow: hidden;
-  border: 1px solid #e1d8c8;
-  border-radius: 18px;
-  background: #fffdf8;
-  box-shadow: 0 12px 34px rgb(36 41 33 / 6%);
-  transition: transform .24s ease, box-shadow .24s ease;
-}
-.plan:hover { transform: translateY(-5px); box-shadow: 0 20px 46px rgb(36 41 33 / 12%); }
-.popular-plan { border: 2px solid #c39542; }
-.popular-ribbon { background: #c39542; color: #171b16; }
+.plan { overflow: hidden; border: 1px solid #dfc58e; border-radius: 18px; background: #fffdf8; box-shadow: 0 12px 34px rgb(40 25 5 / 8%); transition: transform .24s ease, box-shadow .24s ease; }
+.plan:hover { transform: translateY(-5px); box-shadow: 0 20px 46px rgb(40 25 5 / 15%); }
+.popular-plan { border: 2px solid #e48700; }
+.popular-ribbon { background: linear-gradient(135deg, #ffc247, #e48700); color: #100d08; }
 .plan-emblem { width: 28px; height: 28px; object-fit: contain; }
-.plan-button, .addon-option input { accent-color: #9c7131; }
-.plan-button {
-  border: 0;
-  border-radius: 999px;
-  background: var(--navy-2);
-  color: var(--cream);
-  font-weight: 700;
-  transition: background .2s ease, transform .2s ease;
-}
-.plan-button:hover { background: #334536; transform: translateY(-1px); }
-.trust-badge { border-color: #dfd1b3; border-radius: 14px; background: #fffaf0; }
-.trust-seal {
-  width: 34px;
-  height: 34px;
-  overflow: hidden;
-  color: transparent;
-  font-size: 0;
-  background: var(--aw-emblem) center / contain no-repeat;
-}
-.addon-strip { border-radius: 14px; }
-.brush-payment { border-radius: 16px; }
+.plan-button, .addon-option input { accent-color: #c67800; }
+.plan-button { border: 0; border-radius: 999px; background: #0b0b0a; color: var(--cream); font-weight: 700; transition: background .2s ease, transform .2s ease; }
+.plan-button:hover { background: #2a1b08; transform: translateY(-1px); }
+.trust-badge { border-color: #dfc58e; border-radius: 14px; background: #fff8eb; }
+.trust-seal { width: 34px; height: 34px; overflow: hidden; color: transparent; font-size: 0; background: var(--aw-emblem) center / contain no-repeat; }
+.addon-strip, .brush-payment { border-radius: 14px; }
 
-.about-teaser { padding-block: clamp(56px, 7vw, 88px); background: var(--navy-2); }
+.about-teaser { padding-block: clamp(56px, 7vw, 88px); background: #0b0b0a; }
 .about-teaser h2 { letter-spacing: -.04em; }
 .about-teaser h2 strong { color: var(--gold-bright); }
-.site-footer { background: #0c120f; border-top: 1px solid rgb(240 198 109 / 14%); }
+.site-footer { background: #000; border-top: 1px solid #f5a40044; }
 .footer-links a:hover { color: var(--gold-bright); }
-.footer-legal, .footer-copyright { color: #a8b1a7; }
-.heritage-canvas { opacity: .28; }
+.footer-legal, .footer-copyright { color: #b9b0a2; }
+.heritage-canvas { opacity: .3; }
 .reveal { transition: opacity .55s ease, transform .55s ease; }
-.legal-hero { background: radial-gradient(ellipse at 75% 35%, #53654438, transparent 40%), var(--navy); }
+.legal-hero { background: radial-gradient(ellipse at 75% 35%, #f5a40022, transparent 40%), #050505; }
 .legal-emblem { width: 42px; height: 42px; object-fit: contain; }
 
-@media (max-width: 900px) {
-  .topbar { padding-inline: 24px; }
-  .hero-emblem { right: 0; width: 190px; height: 190px; }
-}
+@media (max-width: 900px) { .topbar { padding-inline: 24px; } .hero-emblem { right: 0; width: 190px; height: 190px; } }
 @media (max-width: 620px) {
   .topbar { height: 66px; padding-inline: 15px; }
   .brand-mark, .footer-brand .brand-mark { width: 30px; height: 30px; }
@@ -201,6 +163,4 @@ img[src*="Molten Gold Spearhead Emblem"] { content: var(--aw-emblem); }
   .service-grid, .plan-grid { gap: 13px; }
   .service-card, .plan { border-radius: 14px; }
 }
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
-}
+@media (prefers-reduced-motion: reduce) { *, *::before, *:after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
