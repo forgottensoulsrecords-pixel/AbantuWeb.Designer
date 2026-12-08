@@ -1,55 +1,37 @@
-# AbantuWeb — MaWeb Character Assets
+# AbantuWeb.Designer — AbantuWeb Refresh
 
-**Character:** MaWeb  
-**Person represented:** Nontombi Thabile Blose  
-**Role:** Female developer  
-**Universe:** AbantuWeb.Designer — The Kasi Digital Universe
+A responsive, static website refresh for AbantuWeb.Designer: a Durban-rooted digital studio with a professional street-culture identity. This first refresh phase replaces the campaign/flyer-led homepage with the Kasi-inspired agency direction while preserving the provided business identity, package information, legal details and WhatsApp/email contact routes.
 
-## Included
+## Run locally
 
-- `png/maweb-master-transparent.png` — transparent master character artwork
-- `webp/maweb-master-transparent.webp` — lossless WebP version for web use
-- `preview/maweb-master-white-background.png` — original white-background artwork
-- `preview/maweb-master-preview.jpg` — quick visual preview
-- `metadata/character.json` — character identity and asset status
+Open `index.html` in a browser or run:
 
-## Validation
-
-- PNG and WebP files were opened and verified after export.
-- Transparent master has an alpha channel.
-- Character is isolated from the white background.
-- Original white-background artwork is retained as a visual fallback.
-
-## Animation status
-
-The following are **not included yet** and must be produced as real frame sequences before being called animations:
-
-- Walking
-- Coding
-- Talking
-- Waving
-
-Do not create fake GIFs by repeatedly displaying a still image. Add genuine frame sequences or sprite sheets when available.
-
-## Suggested website usage
-
-```html
-<picture>
-  <source
-    srcset="/assets/characters/maweb/webp/maweb-master-transparent.webp"
-    type="image/webp"
-  />
-  <img
-    src="/assets/characters/maweb/png/maweb-master-transparent.png"
-    alt="MaWeb, AbantuWeb female developer"
-    width="420"
-    loading="lazy"
-  />
-</picture>
+```bash
+python3 -m http.server 8080
 ```
 
-## Suggested repository location
+Then visit `http://localhost:8080`.
 
-`assets/characters/maweb/`
+## Current site
 
-Copy the contents of this pack into that folder.
+- `index.html` — homepage, services, template concepts, character concepts, pricing, about and contact
+- `styles.css` — responsive visual system, CSS artwork, reduced-motion support
+- `script.js` — accessible mobile navigation, package/optional-extra calculator, WhatsApp enquiry flow
+- `template-preview.html` — reserved preview route for the template marketplace (to be implemented in a follow-up)
+
+## Important scope notes
+
+- Template preview links are concepts; no live customisable website builder, customer login, CMS, payment processing, analytics backend or order-management system is included in this static frontend.
+- The character drawings on the homepage are CSS concept placeholders, not approved final character artwork or animation frames.
+- Package prices, legal/company details, delivery estimates, hosting, domain and payment-provider arrangements should be reconfirmed before launch.
+- Translation infrastructure and human-reviewed copy are not yet implemented. English is the current published interface; add locale files and review workflows before advertising multilingual support.
+- Keep approved originals and any licensed imagery. Remove or archive unused legacy artwork only after confirming it is not referenced by another live page or required by the owner.
+
+## Suggested next phases
+
+1. Implement and test individual industry template previews.
+2. Add approved original character and icon artwork with documented asset provenance.
+3. Build real About, Services, Portfolio, How It Works, FAQ and Contact pages as appropriate.
+4. Add human-reviewed locales and language navigation.
+5. Add backend services only when hosting, authentication, privacy and security requirements are defined.
+6. Test keyboard/screen-reader access, mobile layouts, performance and GitHub Pages deployment.
