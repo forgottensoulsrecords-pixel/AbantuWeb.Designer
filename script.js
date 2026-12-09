@@ -4,6 +4,15 @@
   const menuButton = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.nav');
 
+  // Keep the main experience styled as one coherent, premium world without changing page markup.
+  if (!document.querySelector('link[data-premium-experience]')) {
+    const premiumStyles = document.createElement('link');
+    premiumStyles.rel = 'stylesheet';
+    premiumStyles.href = 'premium-experience.css';
+    premiumStyles.dataset.premiumExperience = '';
+    document.head.append(premiumStyles);
+  }
+
   menuButton?.addEventListener('click', () => {
     const open = nav?.classList.toggle('open') ?? false;
     menuButton.setAttribute('aria-expanded', String(open));
@@ -62,5 +71,78 @@
       'Please contact me to confirm the brief and next steps.'
     ].join('\n');
     window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+  });
+
+  // Character performances are finite and always visitor-triggered: no autoplay or idle loops.
+  const greetings = {
+    sakhile: { name: 'Sakhile', line: 'Sawubona! I’m Sakhile. Let’s build something your community can be proud of.', pitch: 0.94 },
+    maweb: { name: 'MaWeb', line: 'Hey there, I’m MaWeb. Bring me your big idea and let’s make it beautiful.', pitch: 1.12 }
+  };
+  let audioContext;
+  const playWelcomeChime = () => {
+    try {
+      const AudioContext = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContext) return;
+      audioContext ||= new AudioContext();
+      if (audioContext.state === 'suspended') audioContext.resume();
+      const now = audioContext.currentTime;
+      [659.25, 830.61].forEach((frequency, index) => {
+        const oscillator = audioContext.createOscillator();
+        const gain = audioContext.createGain();
+        const start = now + index * 0.095;
+        oscillator.type = 'sine';
+        oscillator.frequency.value = frequency;
+        gain.gain.setValueAtTime(0.0001, start);
+        gain.gain.exponentialRampToValueAtTime(0.07, start + 0.018);
+        gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.24);
+        oscillator.connect(gain).connect(audioContext.destination);
+        oscillator.start(start);
+        oscillator.stop(start + 0.25);
+      });
+    } catch { /* Audio is an enhancement; character text remains available. */ }
+  };
+
+  document.querySelectorAll('.character-card').forEach((card) => {
+    const key = card.classList.contains('maweb') ? 'maweb' : card.classList.contains('sakhile') ? 'sakhile' : null;
+    const character = key && greetings[key];
+    if (!character) return;
+
+    const controls = document.createElement('div');
+    controls.className = 'character-controls';
+    controls.innerHTML = `<button class="character-action" type="button" data-character-speak>Hear ${character.name}'s greeting <span aria-hidden="true">↗</span></button><button class="character-move" type="button" data-character-move aria-label="Play a one-time ${character.name} movement">Meet ${character.name}</button><p class="character-dialogue" aria-live="polite" hidden></p>`;
+    card.append(controls);
+
+    const speakButton = controls.querySelector('[data-character-speak]');
+    const moveButton = controls.querySelector('[data-character-move]');
+    const dialogue = controls.querySelector('.character-dialogue');
+    speakButton.addEventListener('click', () => {
+      dialogue.hidden = false;
+      dialogue.textContent = `${character.name}: “${character.line}”`;
+      playWelcomeChime();
+      if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
+        dialogue.textContent += ' (Speech playback is not supported in this browser.)';
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(character.line);
+      utterance.rate = 0.94;
+      utterance.pitch = character.pitch;
+      window.speechSynthesis.speak(utterance);
+    });
+
+    moveButton.addEventListener('click', () => {
+      const avatar = card.querySelector('.avatar');
+      if (!avatar || avatar.classList.contains('character-performing')) return;
+      avatar.classList.add('character-performing');
+      moveButton.disabled = true;
+      dialogue.hidden = false;
+      dialogue.textContent = `${character.name} makes a quick, one-time greeting gesture.`;
+      const finish = () => {
+        avatar.classList.remove('character-performing');
+        moveButton.disabled = false;
+      };
+      avatar.addEventListener('animationend', finish, { once: true });
+      window.setTimeout(finish, 1250);
+    });
   });
 })();
